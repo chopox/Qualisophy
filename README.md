@@ -1,4 +1,4 @@
-# 🚀 Quark Techie
+# 🚀 Qualisophy
 
 Repositorio de prácticas de **Git** desarrollado como parte de mi formación en **QA (Quality Assurance)** durante el módulo de **Formación en Centros de Trabajo (FCT)** de 2º curso del **Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)** en el IES Los Manantiales (Torremolinos).
 
